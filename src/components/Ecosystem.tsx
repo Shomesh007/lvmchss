@@ -6,7 +6,7 @@ export default function Ecosystem() {
       {/* Background Organic Shapes */}
       <div className="absolute top-[-10%] left-[-5%] w-96 h-96 bg-primary/10 rounded-full blur-[80px] -z-10"></div>
       <div className="absolute bottom-[-10%] right-[-5%] w-[500px] h-[500px] bg-primary/5 rounded-full blur-[80px] -z-10"></div>
-      
+
       <div className="relative z-10 w-full max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Column: About & History */}
@@ -14,7 +14,7 @@ export default function Ecosystem() {
             <div className="space-y-2">
               <span className="text-primary font-bold tracking-[0.3em] text-xs uppercase">Est. 2001</span>
               <h2 className="text-5xl lg:text-7xl font-bold leading-[0.9] tracking-tighter text-slate-900">
-                The GSES <br /> <span className="text-primary">Ecosystem</span>
+                The LVM CHSS <br /> <span className="text-primary">Ecosystem</span>
               </h2>
               <p className="text-primary/70 text-lg font-medium tracking-wide pt-4 italic">
                 "Embarking on a journey..."
@@ -27,10 +27,10 @@ export default function Ecosystem() {
               <div className="relative z-10">
                 <h3 className="text-xl font-bold mb-4 flex items-center gap-2">
                   <span className="w-8 h-[2px] bg-primary"></span>
-                  About GSES
+                  About LVM CHSS
                 </h3>
                 <p className="leading-relaxed text-slate-700 mb-6">
-                  Founded on <span className="text-primary font-bold">June 1st, 2001</span>, by Dr. Victoria Vincent, GSES has evolved from a nurturing kindergarten into a premier <span className="text-primary font-bold uppercase tracking-tighter">Class XII</span> institution. A legacy of excellence spanning over two decades of educational innovation.
+                  Founded in <span className="text-primary font-bold">2004</span> by Mr. Ranson Thomas Arokiaraj, LVM CHSS has evolved into a premier <span className="text-primary font-bold uppercase tracking-tighter">Class XII</span> institution. A legacy of excellence spanning over two decades of educational innovation.
                 </p>
                 <div className="flex items-center gap-6 mt-8">
                   <div className="flex flex-col">
@@ -80,9 +80,9 @@ export default function Ecosystem() {
             {/* Decorative Graphic */}
             <div className="hidden lg:block relative h-40 mt-4 overflow-hidden rounded-xl">
               <div className="absolute inset-0 bg-primary/5 border border-dashed border-primary/20 rounded-xl"></div>
-              <img 
-                src="https://picsum.photos/seed/ecosystem/800/400" 
-                alt="Ecosystem" 
+              <img
+                src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&q=80&w=800"
+                alt="Ecosystem"
                 className="w-full h-full object-cover opacity-20 grayscale hover:grayscale-0 transition duration-700"
                 referrerPolicy="no-referrer"
               />
@@ -126,20 +126,18 @@ export default function Ecosystem() {
                   desc: "Felicitation of our high achievers and future leaders."
                 }
               ].map((news, idx) => (
-                <div 
-                  key={idx} 
-                  className={`p-4 rounded border-l-2 group cursor-pointer transition ${
-                    news.active ? 'bg-primary/5 border-primary' : 
-                    news.accent === 'orange' ? 'bg-orange-400/5 border-orange-400' : 
-                    'border-slate-200 hover:border-primary'
-                  }`}
+                <div
+                  key={idx}
+                  className={`p-4 rounded border-l-2 group cursor-pointer transition ${news.active ? 'bg-primary/5 border-primary' :
+                    news.accent === 'orange' ? 'bg-orange-400/5 border-orange-400' :
+                      'border-slate-200 hover:border-primary'
+                    }`}
                 >
                   <div className="flex justify-between items-start mb-2">
-                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded ${
-                      news.active ? 'text-primary bg-primary/10' : 
-                      news.accent === 'orange' ? 'text-orange-600 bg-orange-400/20' : 
-                      'text-slate-500 bg-slate-100'
-                    }`}>
+                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded ${news.active ? 'text-primary bg-primary/10' :
+                      news.accent === 'orange' ? 'text-orange-600 bg-orange-400/20' :
+                        'text-slate-500 bg-slate-100'
+                      }`}>
                       {news.tag}
                     </span>
                     <span className="text-[10px] text-slate-400">{news.date}</span>
@@ -150,7 +148,7 @@ export default function Ecosystem() {
               ))}
             </div>
             <button className="mt-8 group flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest">
-              View All News 
+              View All News
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
           </div>

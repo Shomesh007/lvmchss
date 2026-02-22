@@ -5,11 +5,11 @@ export default function Footer() {
     <footer className="relative w-full pt-16 pb-8 px-6 lg:px-20 overflow-hidden bg-background-light">
       {/* Architectural Background Typography */}
       <div className="absolute top-5 left-[-5%] lg:left-0 opacity-[0.02] flex flex-col pointer-events-none select-none">
-        <span className="text-[15rem] lg:text-[25rem] font-bold leading-[0.8] tracking-tighter">GOOD</span>
-        <span className="text-[15rem] lg:text-[25rem] font-bold leading-[0.8] tracking-tighter ml-20 lg:ml-40">SHEPHERD</span>
+        <span className="text-[12rem] lg:text-[20rem] font-bold leading-[0.8] tracking-tighter uppercase">LORD</span>
+        <span className="text-[12rem] lg:text-[20rem] font-bold leading-[0.8] tracking-tighter ml-20 lg:ml-40 uppercase">VENKATESWARA</span>
       </div>
       <div className="absolute bottom-10 right-[-10%] opacity-[0.02] pointer-events-none select-none">
-        <span className="text-[20rem] lg:text-[35rem] font-bold leading-[0.8] tracking-tighter">GSES</span>
+        <span className="text-[20rem] lg:text-[35rem] font-bold leading-[0.8] tracking-tighter">LVM CHSS</span>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto">
@@ -20,10 +20,10 @@ export default function Footer() {
               <div className="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg shadow-primary/20">
                 <School className="w-8 h-8" />
               </div>
-              <h2 className="text-3xl font-bold tracking-tight">GSES<span className="text-primary">.</span></h2>
+              <h2 className="text-3xl font-bold tracking-tight">LVM CHSS<span className="text-primary">.</span></h2>
             </div>
             <p className="text-sm leading-relaxed max-w-xs text-dark-brown">
-              Empowering minds through innovation and tradition since 1995. Good Shepherd English School is a beacon of holistic learning in the heart of Kerala.
+              Empowering minds through innovation and tradition since 2004. Lord Venkateswara Matric Hr. Sec. School is a beacon of holistic learning in the heart of Tamil Nadu.
             </p>
             {/* Social Card */}
             <div className="glass-card p-4 rounded-xl inline-flex gap-4 shadow-sm w-fit mt-4">
@@ -68,14 +68,14 @@ export default function Footer() {
                   <MapPin className="text-accent w-5 h-5 flex-shrink-0" />
                   <div className="text-sm">
                     <p className="font-bold mb-1">Our Campus</p>
-                    <p className="leading-relaxed text-dark-brown">123 Innovation Drive, Educational Park,<br />CP 4001 Kerala, India</p>
+                    <p className="leading-relaxed text-dark-brown">T. Kallupatti, Madurai District,<br />Tamil Nadu - 625702, India</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
                   <Phone className="text-accent w-5 h-5 flex-shrink-0" />
                   <div className="text-sm">
                     <p className="font-bold mb-1">General Inquiries</p>
-                    <p className="text-dark-brown">+91 123 456 7890</p>
+                    <p className="text-dark-brown">04549 293 915</p>
                   </div>
                 </div>
                 <button className="w-full py-3 bg-primary text-white rounded-lg font-bold text-xs tracking-wide hover:bg-primary/90 transition-all shadow-md shadow-primary/10 flex items-center justify-center gap-2">
@@ -91,8 +91,8 @@ export default function Footer() {
         <div className="relative z-10 max-w-7xl mx-auto mt-12 pt-6 border-t border-primary/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="text-xs flex items-center gap-1 text-dark-brown">
-              <span>© 2024 Good Shepherd English School.</span>
-              <span className="hidden md:inline">Architecting futures since 1995.</span>
+              <span>© 2026 Lord Venkateswara Matric Hr. Sec. School.</span>
+              <span className="hidden md:inline">Architecting futures since 2004.</span>
             </div>
             <div className="flex gap-8 text-xs font-bold uppercase tracking-widest opacity-60">
               <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>

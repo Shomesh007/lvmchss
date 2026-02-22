@@ -2,32 +2,32 @@ import { ArrowUpRight } from 'lucide-react';
 
 const students = [
   {
-    name: "Aria Chen",
+    name: "Ananya Sharma",
     badge: "99.2%",
     role: "Class of 2024",
     achievement: "Board Merit Excellence Award",
-    image: "https://picsum.photos/seed/aria/400/400"
+    image: "https://images.unsplash.com/photo-1544717297-fa15f3f96437?auto=format&fit=crop&q=80&w=400"
   },
   {
-    name: "Marcus Thorne",
+    name: "Karthik Raja",
     badge: "STEM",
     role: "Innovation Lead",
-    achievement: "NASA Innovation Global Finalist",
-    image: "https://picsum.photos/seed/marcus/400/400"
+    achievement: "National Robotics Global Finalist",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=400"
   },
   {
-    name: "Elena Petrov",
+    name: "Meera Krishnan",
     badge: "LEADER",
     role: "Student President",
-    achievement: "International Music Laureate 2023",
-    image: "https://picsum.photos/seed/elena/400/400"
+    achievement: "State Level Arts & Music Laureate",
+    image: "https://images.unsplash.com/photo-1594136905280-83361006b4ae?auto=format&fit=crop&q=80&w=400"
   },
   {
-    name: "Julian Voss",
+    name: "Arjun Varma",
     badge: "ARTS",
     role: "Senior Fellow",
     achievement: "National Design Competition Winner",
-    image: "https://picsum.photos/seed/julian/400/400"
+    image: "https://images.unsplash.com/photo-1590650213165-c1fef80648c4?auto=format&fit=crop&q=80&w=400"
   }
 ];
 
@@ -45,6 +45,14 @@ export default function WallOfExcellence() {
 
       <div className="relative z-10 px-6 lg:px-20 mb-16">
         <div className="max-w-4xl">
+          <div className="relative mb-12 rounded-3xl overflow-hidden border border-primary/20 aspect-[21/9] shadow-2xl">
+            <img
+              src="/indian_students_group_vanguard_1771774375489.png"
+              alt="The Vanguard Students"
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background-light/80 to-transparent"></div>
+          </div>
           <div className="flex items-center gap-4 mb-4">
             <div className="h-px w-12 bg-primary"></div>
             <span className="text-primary font-bold tracking-[0.3em] uppercase text-xs">The Wall of Excellence</span>
@@ -65,9 +73,9 @@ export default function WallOfExcellence() {
             <div key={idx} className="flex-none w-[320px] group">
               <div className="glass-card p-6 rounded-xl hover:scale-105 transition-all duration-500 cursor-pointer shadow-xl shadow-primary/5">
                 <div className="relative mb-6 overflow-hidden aspect-square bg-primary/10 rounded-[2rem]">
-                  <img 
-                    src={student.image} 
-                    alt={student.name} 
+                  <img
+                    src={student.image}
+                    alt={student.name}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     referrerPolicy="no-referrer"
                   />

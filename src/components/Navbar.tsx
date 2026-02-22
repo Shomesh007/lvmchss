@@ -6,9 +6,9 @@ export default function Navbar() {
       <div className="flex items-center gap-10">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 bg-primary flex items-center justify-center rounded-lg">
-            <span className="text-background-light font-bold text-xl">V</span>
+            <span className="text-background-light font-bold text-xl">L</span>
           </div>
-          <h2 className="text-xl font-bold tracking-tight text-dark-brown">VANGUARD</h2>
+          <h2 className="text-xl font-bold tracking-tight text-dark-brown">LVM CHSS</h2>
         </div>
         <nav className="hidden md:flex items-center gap-8">
           <a href="#" className="text-sm font-semibold uppercase tracking-widest hover:text-primary transition-colors">Admissions</a>

@@ -6,7 +6,7 @@ const testimonials = [
     role: "Verified Parent",
     text: "Excellent school environment with a focus on holistic growth and futuristic learning methods. The infrastructure supports creativity beyond the classroom.",
     rating: 4.5,
-    image: "https://picsum.photos/seed/latha/200/200",
+    image: "https://images.unsplash.com/photo-1590650115784-072ec7ed7f4d?auto=format&fit=crop&q=80&w=200",
     asymmetric: true
   },
   {
@@ -14,7 +14,7 @@ const testimonials = [
     role: "Community Member",
     text: "The faculty is dedicated and the student development programs are truly transformative. My child has found a new sense of confidence here.",
     rating: 5,
-    image: "https://picsum.photos/seed/visaga/200/200",
+    image: "https://images.unsplash.com/photo-1507152832244-10d45c7eda57?auto=format&fit=crop&q=80&w=200",
     asymmetric: true,
     offset: true
   },
@@ -23,7 +23,7 @@ const testimonials = [
     role: "Happy Parent",
     text: "A safe, welcoming community where every child feels valued and inspired to excel. The balance of academic rigor and emotional wellbeing is perfect.",
     rating: 5,
-    image: "https://picsum.photos/seed/saranya/200/200",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
     asymmetric: true
   },
   {
@@ -31,7 +31,7 @@ const testimonials = [
     role: "Alumni Family",
     text: "Outstanding commitment to developing well-rounded individuals through innovative curriculum. The results we see in our children's curiosity are priceless.",
     rating: 5,
-    image: "https://picsum.photos/seed/free/200/200",
+    image: "https://images.unsplash.com/photo-1544168190-79c17527004f?auto=format&fit=crop&q=80&w=200",
     asymmetric: true,
     large: true
   }
@@ -66,9 +66,9 @@ export default function Testimonials() {
               {[1, 2, 3, 4].map(i => <Star key={i} className="w-5 h-5 fill-current" />)}
               <Star className="w-5 h-5" />
             </div>
-            <p className="text-dark-brown/60 font-medium uppercase tracking-widest text-sm">111 Google Reviews</p>
+            <p className="text-dark-brown/60 font-medium uppercase tracking-widest text-sm">111 Parent & Community Reviews</p>
             <a href="#" className="mt-4 flex items-center gap-2 px-6 py-2 bg-primary/10 text-primary font-bold rounded-full hover:bg-primary hover:text-white transition-all duration-300">
-              View on Google <ExternalLink className="w-4 h-4" />
+              {/* Removed View on Google button */}
             </a>
           </div>
         </div>
@@ -77,8 +77,8 @@ export default function Testimonials() {
       {/* Grid */}
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 relative items-start">
         {testimonials.map((t, idx) => (
-          <div 
-            key={idx} 
+          <div
+            key={idx}
             className={`col-span-12 ${t.large ? 'md:col-span-7 lg:col-span-6' : t.offset ? 'md:col-span-5 lg:col-span-5 md:mt-24' : 'md:col-span-6 lg:col-span-4'} glass-card p-8 shadow-2xl relative group hover:-translate-y-2 transition-all duration-500`}
             style={{
               clipPath: 'polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%)'
@@ -106,7 +106,7 @@ export default function Testimonials() {
             <div className="flex justify-between items-center border-t border-primary/10 pt-6">
               <span className="text-sm font-semibold uppercase tracking-wider text-primary/60">{t.role}</span>
               <a href="#" className="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
-                Google <ExternalLink className="w-4 h-4" />
+                Read More
               </a>
             </div>
           </div>

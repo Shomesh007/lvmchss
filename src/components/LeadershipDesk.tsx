@@ -21,7 +21,7 @@ export default function LeadershipDesk() {
         </div>
         <div className="glass-card p-6 rounded-2xl max-w-sm border-l-4 border-l-primary">
           <p className="text-sm leading-relaxed opacity-80">
-            At GSES, leadership is not a position, but a perspective. We navigate the intersection of tradition and digital transformation.
+            At LVM CHSS, leadership is not a position, but a perspective. We navigate the intersection of tradition and digital transformation.
           </p>
         </div>
       </div>
@@ -34,9 +34,9 @@ export default function LeadershipDesk() {
             <div className="relative group">
               <div className="absolute -inset-4 bg-primary/5 rounded-[2rem] blur-xl group-hover:bg-primary/10 transition-colors"></div>
               <div className="relative rounded-[2rem] overflow-hidden border border-white/50 aspect-[4/5] shadow-2xl">
-                <img 
-                  src="https://picsum.photos/seed/president/800/1000" 
-                  alt="President" 
+                <img
+                  src="/school_president_portrait_1771774332046.png"
+                  alt="President"
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                   referrerPolicy="no-referrer"
                 />
@@ -60,7 +60,7 @@ export default function LeadershipDesk() {
                 <span className="text-[10px] font-bold uppercase tracking-widest opacity-50 text-primary">Founder's Note</span>
               </div>
               <p className="text-lg leading-relaxed opacity-80">
-                For over two decades, the journey of GSES has been defined by a relentless pursuit of imparting knowledge that transcends textbooks. Our mission is to build a foundation where every student becomes a beacon of progress.
+                For over two decades, the journey of LVM CHSS has been defined by a relentless pursuit of imparting knowledge that transcends textbooks. Our mission is to build a foundation where every student becomes a beacon of progress.
               </p>
               <div className="flex gap-4 pt-4">
                 <div className="flex flex-col">
@@ -83,7 +83,7 @@ export default function LeadershipDesk() {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 glass-card p-4 rounded-full border border-primary/30 rotate-45">
               <div className="-rotate-45 text-primary">
                 <div className="w-6 h-6 border-2 border-primary rounded-full flex items-center justify-center">
-                   <div className="w-2 h-2 bg-primary rounded-full"></div>
+                  <div className="w-2 h-2 bg-primary rounded-full"></div>
                 </div>
               </div>
             </div>
@@ -123,9 +123,9 @@ export default function LeadershipDesk() {
           <div className="lg:col-span-5 order-1 lg:order-2">
             <div className="relative group">
               <div className="relative rounded-[3rem] overflow-hidden border border-white/50 aspect-square shadow-2xl">
-                <img 
-                  src="https://picsum.photos/seed/principal/800/800" 
-                  alt="Principal" 
+                <img
+                  src="/school_principal_portrait_1771774348130.png"
+                  alt="Principal"
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                   referrerPolicy="no-referrer"
                 />
@@ -141,8 +141,8 @@ export default function LeadershipDesk() {
 function Psychology({ className }: { className?: string }) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
-      <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-4 4 8 8 0 1 1-8-8 4 4 0 0 1 4-4Z"/>
-      <circle cx="12" cy="12" r="3"/>
+      <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-4 4 8 8 0 1 1-8-8 4 4 0 0 1 4-4Z" />
+      <circle cx="12" cy="12" r="3" />
     </svg>
   );
 }

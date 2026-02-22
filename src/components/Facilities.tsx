@@ -5,41 +5,41 @@ const facilities = [
     id: "01",
     title: "Creative Education (AV)",
     desc: "Immersive spatial sound labs and digital canvas integration for the next generation of media artists.",
-    image: "https://picsum.photos/seed/av/800/600",
+    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800",
     loc: "LOC_STUDIO_ALPHA"
   },
   {
     id: "02",
     title: "Adaptive Classrooms",
     desc: "Dynamic hubs designed for fluid peer-to-peer cognitive exchange and collaborative discovery.",
-    image: "https://picsum.photos/seed/classroom/800/800",
+    image: "/modern_school_classroom_india_1771774394268.png",
     overlay: true
   },
   {
     id: "03",
     title: "Infrastructure",
     desc: "Net-zero energy systems seamlessly integrated within the kinetic skin of our architectural ecosystem.",
-    image: "https://picsum.photos/seed/infra/800/450",
+    image: "https://images.unsplash.com/photo-1523050335456-c38466a18d71?auto=format&fit=crop&q=80&w=800",
     dark: true
   },
   {
     id: "04",
     title: "Research Labs",
     desc: "Cutting-edge facilities equipped for bio-engineering and advanced robotics synthesis.",
-    image: "https://picsum.photos/seed/lab/600/800",
+    image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=800",
     gradient: true
   },
   {
     id: "05",
     title: "The Great Library",
     desc: "A silent atrium for deep focus, archival research, and seamless digital manuscript access.",
-    image: "https://picsum.photos/seed/library/800/600"
+    image: "/indian_school_library_1771774421952.png"
   },
   {
     id: "06",
     title: "Sports & Games",
     desc: "High-performance athletic spaces utilizing biometric tracking and adaptive terrain for peak physical optimization.",
-    image: "https://picsum.photos/seed/sports/800/450",
+    image: "/indian_school_sports_ground_1771774440782.png",
     active: true
   }
 ];
@@ -91,7 +91,7 @@ export default function Facilities() {
                   {item.overlay && <div className="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>}
                 </div>
               )}
-              
+
               <div className="p-8">
                 {item.active && (
                   <div className="flex items-center gap-2 mb-2">
